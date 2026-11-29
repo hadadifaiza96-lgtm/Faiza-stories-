@@ -1,12 +1,13 @@
-{
-  "background_color": "#ffffff",
-  "dir": "ltr",
+ {
+  "name": "قصص فايزة",
+  "short_name": "قصص فايزة",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "name": "hadadifaiza96-lgtm.github",
-  "orientation": "any",
-  "scope": "/",
-  "short_name": "hadadifaiza96-lgtm.github",
-  "start_url": "/",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
   "theme_color": "#ffffff",
-  "description": "قصص مكتوبة وصوتية من تأليف الكاتبة فايزة حدادي، استمتعوا بالقراءة والاستماع إلى أجمل القصص."
+  "description": "قصص مكتوبة وصوتية من تأليف الكاتبة فايزة حدادي"
 }
